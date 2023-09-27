@@ -1,1 +1,1 @@
-WIP
+User manual: WIP
